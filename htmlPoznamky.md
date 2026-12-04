@@ -66,3 +66,18 @@
 ```
 
 ## 4.12.2026
+
+**Základní struktura:**
+```html
+<html>
+  <head>
+
+    <link ...>
+  </head>
+  <body>
+
+    <script ...>
+  </body>
+</html>
+```
+

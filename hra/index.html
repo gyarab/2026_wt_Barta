@@ -8,7 +8,7 @@
       <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
       
       <style>
-          .navigator{
+          nav{
               background-color: rgb(206, 217, 38);
               padding: 5px;
           }
@@ -19,12 +19,18 @@
           .tlacitka{
             margin: 40px 0 0 0;
           }
+          .skoreText{
+            padding:0;
+            margin:0;
+          }
           .skore{
             color:white;
             background: black;
-            text-align: center;
             border-radius: 7px;
             padding: 6px 0;
+            display: flex;
+            align-content: center;
+            justify-content: center;
           }
           .karticky{
             margin: 40px 0;
@@ -33,7 +39,7 @@
             border-radius: 20px;
             border: 5px solid black;
           }
-          .paticka{
+          footer{
             margin: 40px 0 0 0;
             background-color: black;
             color:white;
@@ -42,7 +48,7 @@
       </style>
       
   </head>
-  <body>
+  <body id="scrollToUvod">
       <dialog class="dialog dialog-slide-up" id="hotovo">
         <div class="dialog-header">
           <h1 class="dialog-title">Dokončeno</h1>
@@ -57,7 +63,8 @@
           <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Zavřít</button>
         </div>
       </dialog>
-      <nav class="navbar md:navbar-expand sticky-top navigator">
+
+      <nav class="navbar md:navbar-expand sticky-top">
           <div class="container">
           
               <a class="navbar-brand">
@@ -79,10 +86,10 @@
                   <ul class="navbar-nav">
                   
                     <li class="nav-item">
-                      <a class="theme-inverse btn-text" href="#">Hra</a>
+                      <a class="theme-inverse btn-text nav-link" data-bs-dismiss="drawer" data-bs-target="#navbarNav" href="#scrollToUvod">Úvod</a>
                     </li>
                     <li class="nav-item">
-                      <a class="theme-inverse btn-text" href="#">Konec</a>
+                      <a class="theme-inverse btn-text nav-link" data-bs-dismiss="drawer" data-bs-target="#navbarNav" href="#scrollToHra">Hra</a>
                     </li>
                   
                   </ul>
@@ -95,13 +102,13 @@
     
       <div class="container">
       
-        <div class="uvod" id="scrollToHra">
+        <div class="uvod">
           <h1><strong>Pexeso</strong></h1>
           <h4>Zahrajte si pexeso! Poznejte a spojte vozidla MHD v Praze</h4>
         </div>
       
 
-        <div class="tlacitka">
+        <div class="tlacitka" id="scrolltoHra">
           <div class="grid grid-cols-1 md:grid-cols-3">
           
             <button type="button" class="theme-inverse btn-outline" data-bs-toggle="dialog" data-bs-target="#exampleDialog">
@@ -122,7 +129,7 @@
             </dialog>
             
             <div class="skore">
-              <h5>Počet pokusů: 
+              <h5 class="skoreText">Počet pokusů: 
                 <span id="skore"></span>
               </h5>
             </div>
@@ -134,27 +141,28 @@
           </div>
         </div>
 
-        <div class="karticky">
-          <div class="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-            <img id=0 onclick="otoc(0)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-            <img id=1 onclick="otoc(1)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-            <img id=2 onclick="otoc(2)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-            <img id=3 onclick="otoc(3)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-            <img id=4 onclick="otoc(4)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-            <img id=5 onclick="otoc(5)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-            <img id=6 onclick="otoc(6)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-            <img id=7 onclick="otoc(7)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-            <img id=8 onclick="otoc(8)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-            <img id=9 onclick="otoc(9)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-            <img id=10 onclick="otoc(10)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-            <img id=11 onclick="otoc(11)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+        <div id="scrollToHra">
+          <main class="karticky">
+            <div class="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+              <img id=0 onclick="otoc(0)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+              <img id=1 onclick="otoc(1)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+              <img id=2 onclick="otoc(2)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+              <img id=3 onclick="otoc(3)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+              <img id=4 onclick="otoc(4)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+              <img id=5 onclick="otoc(5)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+              <img id=6 onclick="otoc(6)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+              <img id=7 onclick="otoc(7)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+              <img id=8 onclick="otoc(8)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+              <img id=9 onclick="otoc(9)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+              <img id=10 onclick="otoc(10)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+              <img id=11 onclick="otoc(11)" src="./Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+            </div>
           </div>
         </div>
         
-      
       </div>
 
-      <div class="paticka" id="scrollToKonec">
+      <footer>
         <div class="container">
           <h5>Vytvořil Adam Bárta</h5>
         </div>
