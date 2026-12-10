@@ -1,0 +1,37 @@
+nav{
+    background-color: rgb(206, 217, 38);
+    padding: 5px;
+}
+.uvod{
+  text-align: center;
+  margin: 20px 0 0 0;
+}
+.tlacitka{
+  margin: 40px 0 0 0;
+}
+.skoreText{
+  padding:0;
+  margin:0;
+}
+.skore{
+  color:white;
+  background: black;
+  border-radius: 7px;
+  padding: 6px 0;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+}
+.karticky{
+  margin: 40px 0;
+}
+.karticka{
+  border-radius: 20px;
+  border: 5px solid black;
+}
+footer{
+  margin: 40px 0 0 0;
+  background-color: black;
+  color:white;
+  padding: 30px;
+}
