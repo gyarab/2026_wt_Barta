@@ -19,12 +19,7 @@ let neotacet = []; // kartičky uhodnuté a které nelze otáčet zpět
 zamichat();
 
 function otoc(cislo){
-    console.log(lzeOtocit(cislo));
-    console.log(neotacet.includes(cislo));
-    console.log(posl_cislo == cislo);
-    console.log(prave_cislo == cislo);
     if (lzeOtocit(cislo) == true && lzeOtocitVse == true){
-        console.log("jsem tu");
         lokace = "./img/Karticky/" + noveKarticky[cislo] + ".png";
         mista[cislo].src = lokace;
         pokusu = pokusu + 1;
@@ -33,9 +28,11 @@ function otoc(cislo){
             prave_cislo = cislo;
             if (noveKarticky[cislo] == noveKarticky[posl_cislo]){
                 neotacet.push(cislo, posl_cislo);
-                zkontrolujHotovost();
+                kontrolaKonce();
+                posl_cislo = 100;
+                prave_cislo = 100;
                 console.log(neotacet);
-            } else{
+            } else {
                 lzeOtocitVse = false;
                 setTimeout(() => {
                     mista[posl_cislo].src = "./img/Karticky/zakryteLogoPexeso2.png";
@@ -43,6 +40,7 @@ function otoc(cislo){
                     lzeOtocitVse = true;
                     posl_cislo = 100; 
                     prave_cislo = 100;
+
                 }, 800);
             }
             skore.innerHTML = pokusu / 2;
@@ -63,7 +61,7 @@ function lzeOtocit(cislo){
     }
 }
 
-function zkontrolujHotovost(){
+function kontrolaKonce(){
     if (neotacet.length == 12){
         skoreFinal.innerHTML = pokusu / 2;
         document.getElementById('hotovo').showModal();
@@ -82,7 +80,7 @@ function zamichat(){
     pokusu = 0;
     skore.innerHTML = 0;
     neotacet = [];
-    posl_cislo == 100;
+    posl_cislo = 100;
     prave_cislo = 100;
 
     let obsazene_pozice = [];

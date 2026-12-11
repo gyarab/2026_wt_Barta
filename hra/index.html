@@ -9,7 +9,7 @@
       <link rel="stylesheet" href="./style.css">
       
   </head>
-  <body id="scrollToUvod">
+  <body data-bs-spy="scroll" data-bs-target="#list-example" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0" id="scrollToUvod">
       <dialog class="dialog dialog-slide-up" id="hotovo">
         <div class="dialog-header">
           <h1 class="dialog-title">Dokončeno</h1>
@@ -47,10 +47,10 @@
                   <ul class="navbar-nav">
                   
                     <li class="nav-item">
-                      <a class="theme-inverse btn-text nav-link" data-bs-dismiss="drawer" data-bs-target="#navbarNav" href="#scrollToUvod">Úvod</a>
+                      <a class="theme-inverse btn-text" data-bs-dismiss="drawer" data-bs-target="#navbarNav" href="#scrollToUvod">Úvod</a>
                     </li>
                     <li class="nav-item">
-                      <a class="theme-inverse btn-text nav-link" data-bs-dismiss="drawer" data-bs-target="#navbarNav" href="#scrollToHra">Hra</a>
+                      <a class="theme-inverse btn-text" data-bs-dismiss="drawer" data-bs-target="#navbarNav" href="#scrollToHra">Hra</a>
                     </li>
                   
                   </ul>
@@ -69,7 +69,7 @@
         </div>
       
 
-        <div class="tlacitka" id="scrolltoHra">
+        <div class="tlacitka">
           <div class="grid grid-cols-1 md:grid-cols-3">
           
             <button type="button" class="theme-inverse btn-outline" data-bs-toggle="dialog" data-bs-target="#exampleDialog">
@@ -89,7 +89,7 @@
               </div>
             </dialog>
             
-            <div class="skore">
+            <div class="skore" id="scrollToHra">
               <h5 class="skoreText">Počet pokusů: 
                 <span id="skore"></span>
               </h5>
@@ -102,24 +102,22 @@
           </div>
         </div>
 
-        <div id="scrollToHra">
-          <main class="karticky">
-            <div class="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-              <img id=0 onclick="otoc(0)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-              <img id=1 onclick="otoc(1)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-              <img id=2 onclick="otoc(2)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-              <img id=3 onclick="otoc(3)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-              <img id=4 onclick="otoc(4)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-              <img id=5 onclick="otoc(5)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-              <img id=6 onclick="otoc(6)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-              <img id=7 onclick="otoc(7)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-              <img id=8 onclick="otoc(8)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-              <img id=9 onclick="otoc(9)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-              <img id=10 onclick="otoc(10)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-              <img id=11 onclick="otoc(11)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
-            </div>
-          </main >
-        </div>
+        <main class="karticky">
+          <div class="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+            <img id=0 onclick="otoc(0)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+            <img id=1 onclick="otoc(1)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+            <img id=2 onclick="otoc(2)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+            <img id=3 onclick="otoc(3)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+            <img id=4 onclick="otoc(4)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+            <img id=5 onclick="otoc(5)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+            <img id=6 onclick="otoc(6)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+            <img id=7 onclick="otoc(7)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+            <img id=8 onclick="otoc(8)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+            <img id=9 onclick="otoc(9)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+            <img id=10 onclick="otoc(10)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+            <img id=11 onclick="otoc(11)" src="./img/Karticky/zakryteLogoPexeso2.png" alt="nic" class="img-fluid karticka">
+          </div>
+        </main >
         
       </div>
 

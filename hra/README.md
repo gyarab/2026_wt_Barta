@@ -26,15 +26,14 @@ Autor: Adam Bárta
 
 | Soubor | Co to je | Zdroj |
 |---|---|---|
-| `./img/Karticky/52t.png` | karta pexesa | https://www.dpp.cz/spolecnost/o-spolecnosti/vozovy-park/tramvaje/skoda-52t |
-| `./img/Karticky/KT8.png` | karta pexesa | https://pid.cz/v-praze-jezdi-prvni-tramvaj-v-novem-kabatu-prazske-integrovane-dopravy/ |
-| `./img/Karticky/NB18.png` | karta pexesa | https://www.dpp.cz/vozovy-park/autobusy-a-elektrobusy/sor-nb18 |
-| `./img/Karticky/RegioFox.png` | karta pexesa | Vlastní Foto |
-| `./img/Karticky/RegioPanter.png` | karta pexesa | Vlastní Foto |
-| `./img/Karticky/Trollino24.png` | karta pexesa | https://www.dpp.cz/vozovy-park/trolejbusy/skoda-solaris-24m |
-| `./img/Karticky/zakryteLogoPexeso2.png` | karta pexesa | Vlastní grafika |
-|
-| `./img/Logo2(orez).png` | karta pexesa | Vlastní grafika|
+| `./img/Karticky/52t.png` | Karta pexesa | https://www.dpp.cz/spolecnost/o-spolecnosti/vozovy-park/tramvaje/skoda-52t |
+| `./img/Karticky/KT8.png` | Karta pexesa | https://pid.cz/v-praze-jezdi-prvni-tramvaj-v-novem-kabatu-prazske-integrovane-dopravy/ |
+| `./img/Karticky/NB18.png` | Karta pexesa | https://www.dpp.cz/vozovy-park/autobusy-a-elektrobusy/sor-nb18 |
+| `./img/Karticky/RegioFox.png` | Karta pexesa | Vlastní Foto |
+| `./img/Karticky/RegioPanter.png` | Karta pexesa | Vlastní Foto |
+| `./img/Karticky/Trollino24.png` | Karta pexesa | https://www.dpp.cz/vozovy-park/trolejbusy/skoda-solaris-24m |
+| `./img/Karticky/zakryteLogoPexeso2.png` | Spodní strana karty pexesa | Vlastní grafika |
+| `./img/Logo2(orez).png` | Logo webu | Vlastní grafika|
 
 
 ## 4. Zdroje
@@ -44,3 +43,4 @@ Autor: Adam Bárta
 - https://www.youtube.com/watch?v=xKOyDDuQSVY&list=LL&index=13
 - https://www.w3schools.com/js/js_random.asp
 - https://www.geeksforgeeks.org/javascript/javascript-set-an-image-source-dynamically-using-js/
+- **Gemini** (automatický model) - nápověda o logických chybách programu, nápověda ohledně nastavování kartiček: `mista[cislo].src = lokace;`

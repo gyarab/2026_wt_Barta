@@ -80,4 +80,8 @@
   </body>
 </html>
 ```
+## 11.12.2026
+
+- **`async function()`** - probíhá na pozadí, paralelně k hlavnímu kódu
+
 
